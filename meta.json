@@ -5,10 +5,6 @@
   "subdomain": "monolithstudio",
   "year": 2026,
   "status": "live",
-  "stack": [
-    "HTML",
-    "CSS",
-    "JS"
-  ],
-  "github": ""
+  "stack": ["HTML", "CSS", "JS"],
+  "github": "https://github.com/JorgeTorrv/monolith-studio"
 }
