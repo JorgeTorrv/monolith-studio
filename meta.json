@@ -1,0 +1,14 @@
+{
+  "name": "Monolith Studio",
+  "description": "Landing page for a fictional design agency",
+  "category": "personal",
+  "subdomain": "monolithstudio",
+  "year": 2026,
+  "status": "live",
+  "stack": [
+    "HTML",
+    "CSS",
+    "JS"
+  ],
+  "github": ""
+}
